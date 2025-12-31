@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "444381845024",
+    "project_id": "video-chat-e02cd",
+    "storage_bucket": "video-chat-e02cd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:444381845024:android:4107f68c3ca60a3ad0ce45",
+        "android_client_info": {
+          "package_name": "com.example.video_chat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8mgI0VI52MFQXqBony1PgiSgszTijy8s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
